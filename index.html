@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blue Flaafel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">Blue Flaafel</a>
+
+      <nav class="links">
+        <a class="active" href="index.html">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+
+      <button class="nav-btn" id="navBtn" aria-label="القائمة">☰</button>
+    </div>
+
+    <div class="mobile-links" id="mobileLinks">
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">تواصل معنا</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>حلول رقمية بسيطة، حديثة، وفعّالة</h1>
+        <p>
+          نساعدك على تحويل فكرتك إلى موقع احترافي يعكس هويتك ويقربك من عملائك.
+        </p>
+
+        <div class="cta">
+          <a class="btn" href="contact.html">ابدأ الآن</a>
+          <a class="btn ghost" href="about.html">اعرف عنا أكثر</a>
+        </div>
+
+        <div class="quick">
+          <div class="card">
+            <h3>📧 البريد</h3>
+            <p><a href="mailto:info@yourcompany.com">info@yourcompany.com</a></p>
+          </div>
+          <div class="card">
+            <h3>📞 الهاتف</h3>
+            <p><a href="tel:+46700000000">+46 7X XXX XX XX</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-img" aria-hidden="true">
+        <div class="img-placeholder">
+          <span>صورة / بانر</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT PREVIEW -->
+  <section class="section">
+    <div class="container grid-2">
+      <div class="img-placeholder small">
+        <span>صورة</span>
+      </div>
+      <div>
+        <h2>من نحن</h2>
+        <p>
+          نحن فريق شغوف بالتصميم والتقنية، نعمل على إنشاء مواقع ويب بسيطة واحترافية تناسب الأفراد والشركات الصغيرة.
+          نؤمن أن الموقع الجيد لا يجب أن يكون معقداً أو مكلفاً، بل واضحاً، سريعاً، وسهل الاستخدام.
+        </p>
+        <a class="link" href="about.html">اقرأ المزيد →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT STRIP -->
+  <section class="section alt">
+    <div class="container">
+      <h2>تواصل معنا</h2>
+      <p class="muted">اترك لنا رسالة، وسنرد عليك بأقرب وقت.</p>
+
+      <form class="form" id="contactForm" novalidate>
+        <div class="row">
+          <label>
+            الاسم الكامل
+            <input type="text" name="name" placeholder="اكتب اسمك" required />
+          </label>
+          <label>
+            البريد الإلكتروني
+            <input type="email" name="email" placeholder="example@mail.com" required />
+          </label>
+        </div>
+
+        <div class="row">
+          <label>
+            رقم الهاتف
+            <input type="tel" name="phone" placeholder="+46..." />
+          </label>
+          <label>
+            الرسالة
+            <input type="text" name="message" placeholder="كيف نساعدك؟" required />
+          </label>
+        </div>
+
+        <button class="btn" type="submit">إرسال</button>
+        <p class="note" id="formNote"></p>
+      </form>
+    </div>
+  </section>
+ <img src="images/about.jpg" alt="من نحن" class="img">
+<img src="images/hero.jpg" alt="صورة" class="img">
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2025 Blue Flaafel — جميع الحقوق محفوظة</p>
+      <p class="muted">Email: info@yourcompany.com | Phone: +46 7X XXX XX XX</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<img src="images/hero.jpg" alt="صورة" class="img">
